@@ -1,0 +1,4 @@
+container_name = "terraform-nginx-demo"
+image_name     = "nginx:1.27-alpine"
+external_port  = 8080
+internal_port  = 80
