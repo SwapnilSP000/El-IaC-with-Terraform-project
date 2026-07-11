@@ -1,12 +1,64 @@
-node_modules/
+############################
+# Terraform
+############################
 .terraform/
-.terraform.lock.hcl
-terraform.tfstate
-terraform.tfstate.backup
 *.tfstate
 *.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+############################
+# Terraform Variables
+############################
+terraform.tfvars
+*.auto.tfvars
+
+############################
+# Environment Files
+############################
 .env
-logs/
+.env.local
+
+############################
+# IDE
+############################
 .vscode/
 .idea/
+
+############################
+# Operating System
+############################
+Thumbs.db
 .DS_Store
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Temporary Files
+############################
+tmp/
+temp/
+
+############################
+# Build Artifacts
+############################
+dist/
+build/
+
+############################
+# Coverage
+############################
+coverage/
+
+############################
+# Python Cache (if present)
+############################
+__pycache__/
+*.pyc
